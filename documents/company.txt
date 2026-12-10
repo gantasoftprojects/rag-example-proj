@@ -1,0 +1,5 @@
+I am text document
+Company Name: GANTASOFT
+Department: Software Development
+Technology: Python and Generative AI
+Location: Hyderabad
